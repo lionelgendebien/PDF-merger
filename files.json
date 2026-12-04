@@ -1,0 +1,8 @@
+{
+  "output": "output/[merged_file_name].pdf",
+  "files": [
+    "inputs/[file1_name].pdf",
+    "inputs/[file2_name].pdf",
+    "inputs/[file3_name].pdf"
+  ]
+}

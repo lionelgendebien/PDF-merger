@@ -1,0 +1,9 @@
+# Environnement Python
+.venv/
+__pycache__/
+
+# Documents personnels : ne pas les publier sur GitHub
+inputs/*
+!inputs/.gitkeep
+output/*
+!output/.gitkeep
